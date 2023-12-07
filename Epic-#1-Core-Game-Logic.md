@@ -1,4 +1,4 @@
-## User stories
+### User stories
 
 - As a player, I want the game to automatically switch the active player between turns so that responsibility is not on me.
 - As a player, I want the game to let me know when it is my turn to roll the dice so that there is no confusion.
