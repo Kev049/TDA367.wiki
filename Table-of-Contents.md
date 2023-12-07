@@ -6,3 +6,10 @@
 - [Epic #3 Player Piece Logic]()
 - [Epic #4 Powerups]()
 - [Installation & Setup]()
+---
+## Group Members
+- Kevin Collins
+- Simon Hammerlid
+- Liam Mayor
+- Wilmer Greppe
+- Philip Öhman
