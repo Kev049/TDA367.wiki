@@ -4,5 +4,5 @@ As a player, I want the game to let me know when it is my turn to roll the dice 
 ### [User Story 1.2](https://github.com/Kev049/TDA367/issues/8)
 As a player, I want the game to automatically switch the active player between turns so that responsibility is not on me.
 
-### User Story 1.3
+### [User Story 1.3](https://github.com/Kev049/TDA367/issues/11)
 As a casual player, I want to be able to roll a fair dice so that I can move my pieces in accordance with my dice roll.
