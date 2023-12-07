@@ -1,5 +1,3 @@
-## User Stories
-
 ### [User Story 1.1](https://github.com/Kev049/TDA367/issues/8)
 As a player, I want the game to automatically switch the active player between turns so that responsibility is not on me.
 
