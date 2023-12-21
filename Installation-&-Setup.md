@@ -19,7 +19,7 @@ Visit the TurboFia GitHub repository to download the latest release:
 
 * [GitHub Repository](https://github.com/Kev049/TDA367)
 
-Click on the "Releases" section (to the right-hand-side of your screen) to find the latest version. Once you have selected the latest release, download the JAR file. At the time of writing you can find our latest release (TurboFia-1.0-SNAPSHOT.jar) here.
+Click on the "Releases" section (to the right-hand-side of your screen) to find the latest version. Once you have selected the latest release, download the JAR file. At the time of writing you can find our latest release (TurboFia-1.0-SNAPSHOT.jar) [here](https://github.com/Kev049/TDA367/releases/tag/submission-v1.0).
 
 ### Step 2: Run TurboFia
 
