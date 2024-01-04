@@ -1,0 +1,5 @@
+### [User Story 5.1]()
+As a player, I want sound effects so that I can more easily keep track of what happens in the game.
+
+### [User Story 5.2]()
+As a colorblind player, I want colors to be distinct from one another and the background, so that I can discern the different components of the GUI.
