@@ -1,4 +1,4 @@
-### [User Story 5.1]()
+### [User Story 5.1](https://github.com/Kev049/TDA367/issues/33)
 As a player, I want sound effects so that I can more easily keep track of what happens in the game.
 
 ### [User Story 5.2]()
