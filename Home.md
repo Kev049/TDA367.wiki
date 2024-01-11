@@ -5,7 +5,7 @@
 - [Epic #2 Menu Functionality](https://github.com/Kev049/TDA367/wiki/Epic-%232-Menu-Functionality)
 - [Epic #3 Player Piece Logic](https://github.com/Kev049/TDA367/wiki/Epic-%233-Player-piece-movement)
 - [Epic #4 Powerups](https://github.com/Kev049/TDA367/wiki/Epic-%234-Powerups)
-- [Epic #5 User experience](https://github.com/Kev049/TDA367/wiki/Epic-%235-User-Experience)
+- [Epic #5 User Experience](https://github.com/Kev049/TDA367/wiki/Epic-%235-User-Experience)
 - [Installation & Setup](https://github.com/Kev049/TDA367/wiki/Installation-&-Setup)
 ---
 
